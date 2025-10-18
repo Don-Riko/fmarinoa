@@ -3,7 +3,7 @@ import { LASTEST_LIMITS } from "./constants.js";
 import { capitalizeFirstLetter, getActorInfo, getRepositoryInfo } from "./utils.js";
 
 const fetchUserEvents = async () => {
-    const url = 'https://api.github.com/users/fmarinoa/events';
+    const url = 'https://api.github.com/users/Don-Riko/events';
     return await fetch(url, {
             headers: { 'Cache-Control': 'no-cache' }
         })

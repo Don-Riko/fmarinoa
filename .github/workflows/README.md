@@ -1,0 +1,1 @@
+Crear el secreto "MAIL" en https://github.com/Don-Riko/Don-Riko/settings/secrets/actions, que como valor contenga el correo que tengas asociados a tu github para poder commitear y pushear los cambios.
